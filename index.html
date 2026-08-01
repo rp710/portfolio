@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rohal Patel — ML Engineer & Data Scientist</title>
+    <meta name="description" content="Portfolio of Rohal Patel — ML Engineer and Data Scientist specializing in production MLOps, deep learning, and end-to-end machine learning systems.">
+    <meta name="author" content="Rohal Patel">
+    <meta property="og:title" content="Rohal Patel — ML Engineer & Data Scientist">
+    <meta property="og:description" content="Building production-grade machine learning systems — from data pipelines to deployed models.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ===== PRELOADER ===== -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-progress">
+                <div class="preloader-bar" id="preloader-bar"></div>
+            </div>
+            <div class="preloader-content">
+                <span class="preloader-name">ROHAL PATEL</span>
+                <span class="preloader-counter" id="preloader-counter">0%</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== CUSTOM CURSOR ===== -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-outline" id="cursor-outline"></div>
+
+    <!-- ===== NOISE OVERLAY ===== -->
+    <div class="noise-overlay"></div>
+
+    <!-- ===== NAVIGATION ===== -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#hero" class="nav-logo" aria-label="Home">RP<span class="accent-dot">.</span></a>
+            <div class="nav-links" id="nav-links">
+                <a href="#about" class="nav-link" data-index="01">About</a>
+                <a href="#projects" class="nav-link" data-index="02">Projects</a>
+                <a href="#skills" class="nav-link" data-index="03">Skills</a>
+                <a href="#contact" class="nav-link" data-index="04">Contact</a>
+            </div>
+            <button class="nav-menu-btn" id="nav-menu-btn" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===== MOBILE MENU ===== -->
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-inner">
+            <div class="mobile-menu-links">
+                <a href="#about" class="mobile-link"><span class="mobile-link-index">01</span>About</a>
+                <a href="#projects" class="mobile-link"><span class="mobile-link-index">02</span>Projects</a>
+                <a href="#skills" class="mobile-link"><span class="mobile-link-index">03</span>Skills</a>
+                <a href="#contact" class="mobile-link"><span class="mobile-link-index">04</span>Contact</a>
+            </div>
+            <div class="mobile-menu-footer">
+                <a href="mailto:rohalpatel25@gmail.com">rohalpatel25@gmail.com</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-gradient-orb orb-1"></div>
+            <div class="hero-gradient-orb orb-2"></div>
+            <div class="hero-gradient-orb orb-3"></div>
+            <div class="hero-grid-lines"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge reveal">
+                <span class="pulse-dot"></span>
+                Available for opportunities
+            </div>
+            <h1 class="hero-title">
+                <span class="hero-line reveal">
+                    <span class="hero-line-inner">Rohal</span>
+                </span>
+                <span class="hero-line reveal" data-delay="0.1">
+                    <span class="hero-line-inner">Patel<span class="accent-dot">.</span></span>
+                </span>
+            </h1>
+            <p class="hero-subtitle reveal" data-delay="0.2">ML Engineer &amp; Data Scientist</p>
+            <p class="hero-description reveal" data-delay="0.3">
+                Building production-grade machine learning systems — from data pipelines<br>
+                to monitored, deployed models that deliver real-world impact.
+            </p>
+            <div class="hero-cta reveal" data-delay="0.4">
+                <a href="#projects" class="btn btn-primary magnetic">
+                    <span>View Projects</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                    </svg>
+                </a>
+                <a href="#contact" class="btn btn-outline magnetic">
+                    <span>Get in Touch</span>
+                </a>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator reveal" data-delay="0.6">
+            <div class="scroll-line"></div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-label reveal">
+                <span class="label-line"></span>
+                <span>About Me</span>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2 class="about-heading reveal">
+                        I craft intelligent systems that turn <span class="text-gradient">data into impact</span>.
+                    </h2>
+                    <p class="about-description reveal" data-delay="0.1">
+                        I'm a Machine Learning Engineer and Data Scientist passionate about building production-grade ML systems. From designing scalable data pipelines to deploying monitored models in production, I specialize in the full ML lifecycle.
+                    </p>
+                    <p class="about-description reveal" data-delay="0.15">
+                        My work spans predictive analytics, deep learning, network security, and MLOps — always with a focus on clean architecture, robust engineering, and real-world applicability.
+                    </p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card glass reveal" data-delay="0.1">
+                        <span class="stat-number" data-count="4">0</span>
+                        <span class="stat-label">Projects Built</span>
+                    </div>
+                    <div class="stat-card glass reveal" data-delay="0.15">
+                        <span class="stat-number" data-count="10">0</span>
+                        <span class="stat-label">ML Models Trained</span>
+                    </div>
+                    <div class="stat-card glass reveal" data-delay="0.2">
+                        <span class="stat-number" data-count="15">0</span>
+                        <span class="stat-label">Tools & Frameworks</span>
+                    </div>
+                    <div class="stat-card glass reveal" data-delay="0.25">
+                        <span class="stat-icon">⚡</span>
+                        <span class="stat-label">End-to-End Pipelines</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== MARQUEE ===== -->
+    <div class="marquee-section">
+        <div class="marquee-track">
+            <div class="marquee-content">
+                <span>MACHINE LEARNING</span>
+                <span class="marquee-separator">✦</span>
+                <span>DEEP LEARNING</span>
+                <span class="marquee-separator">✦</span>
+                <span>MLOPS</span>
+                <span class="marquee-separator">✦</span>
+                <span>DATA SCIENCE</span>
+                <span class="marquee-separator">✦</span>
+                <span>NEURAL NETWORKS</span>
+                <span class="marquee-separator">✦</span>
+                <span>PRODUCTION SYSTEMS</span>
+                <span class="marquee-separator">✦</span>
+                <span>MACHINE LEARNING</span>
+                <span class="marquee-separator">✦</span>
+                <span>DEEP LEARNING</span>
+                <span class="marquee-separator">✦</span>
+                <span>MLOPS</span>
+                <span class="marquee-separator">✦</span>
+                <span>DATA SCIENCE</span>
+                <span class="marquee-separator">✦</span>
+                <span>NEURAL NETWORKS</span>
+                <span class="marquee-separator">✦</span>
+                <span>PRODUCTION SYSTEMS</span>
+                <span class="marquee-separator">✦</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== PROJECTS SECTION ===== -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <div class="section-label reveal">
+                <span class="label-line"></span>
+                <span>Featured Projects</span>
+            </div>
+            <h2 class="section-heading reveal">
+                Selected <span class="text-gradient">Work</span>
+            </h2>
+
+            <!-- Project 1: Student Performance MLOps -->
+            <article class="project-card reveal" data-delay="0.1">
+                <div class="project-visual" style="--grad-1: #6366f1; --grad-2: #06b6d4; --grad-3: #0ea5e9;">
+                    <div class="project-visual-inner">
+                        <div class="pv-shape pv-shape-1"></div>
+                        <div class="pv-shape pv-shape-2"></div>
+                        <div class="pv-shape pv-shape-3"></div>
+                        <div class="pv-grid"></div>
+                        <div class="pv-icon">
+                            <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                                <polyline points="7.5 4.21 12 6.81 16.5 4.21"/>
+                                <polyline points="7.5 19.79 7.5 14.6 3 12"/>
+                                <polyline points="21 12 16.5 14.6 16.5 19.79"/>
+                                <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                                <line x1="12" y1="22.08" x2="12" y2="12"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="project-number">01</div>
+                </div>
+                <div class="project-info">
+                    <div class="project-meta">
+                        <span class="project-category">MLOps • Production System</span>
+                    </div>
+                    <h3 class="project-title">Student Performance Predictor — MLOps</h3>
+                    <p class="project-description">
+                        An end-to-end ML pipeline predicting student math scores from demographic and academic features. Started as a Flask app with a CatBoost model, containerized with Docker and deployed on AWS via ECR and an Application Load Balancer. Evolved into a production-grade MLOps system: a FastAPI service, MLflow experiment tracking, Prometheus + Grafana monitoring dashboards, data-drift alerting via Alertmanager, and full CI/CD with GitHub Actions.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">FastAPI</span>
+                        <span class="tech-tag">Flask</span>
+                        <span class="tech-tag">CatBoost</span>
+                        <span class="tech-tag">MLflow</span>
+                        <span class="tech-tag">Prometheus</span>
+                        <span class="tech-tag">Grafana</span>
+                        <span class="tech-tag">Docker</span>
+                        <span class="tech-tag">AWS ECR/ALB</span>
+                        <span class="tech-tag">GitHub Actions</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="http://student-performance-alb-1273134818.ca-central-1.elb.amazonaws.com/" class="project-link magnetic" target="_blank" rel="noopener noreferrer" aria-label="View live demo of Student Performance Predictor">
+                            <span>Live Demo</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                            </svg>
+                        </a>
+                        <a href="https://github.com/rp710/ML" class="project-link magnetic" target="_blank" rel="noopener noreferrer" aria-label="View GitHub repo for Student Performance Predictor">
+                            <span>GitHub</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 2: Network Security -->
+            <article class="project-card reverse reveal" data-delay="0.1">
+                <div class="project-visual" style="--grad-1: #10b981; --grad-2: #059669; --grad-3: #34d399;">
+                    <div class="project-visual-inner">
+                        <div class="pv-shape pv-shape-1"></div>
+                        <div class="pv-shape pv-shape-2"></div>
+                        <div class="pv-shape pv-shape-3"></div>
+                        <div class="pv-grid"></div>
+                        <div class="pv-icon">
+                            <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                                <path d="M9 12l2 2 4-4"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="project-number">02</div>
+                </div>
+                <div class="project-info">
+                    <div class="project-meta">
+                        <span class="project-category">Cybersecurity • ML Classification</span>
+                    </div>
+                    <h3 class="project-title">Network Security Threat Detector</h3>
+                    <p class="project-description">
+                        An end-to-end ML system for detecting phishing websites using network indicator data. Integrates MongoDB for data ingestion, MLflow + DagsHub for experiment tracking, and a FastAPI service enabling on-demand model training and CSV-based batch predictions with an interactive results table.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">FastAPI</span>
+                        <span class="tech-tag">MongoDB</span>
+                        <span class="tech-tag">MLflow</span>
+                        <span class="tech-tag">DagsHub</span>
+                        <span class="tech-tag">Scikit-Learn</span>
+                        <span class="tech-tag">KNN Imputer</span>
+                        <span class="tech-tag">Docker</span>
+                        <span class="tech-tag">GitHub Actions</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="http://15.222.254.168:8080/" class="project-link magnetic" target="_blank" rel="noopener noreferrer" aria-label="View live demo of Network Security Threat Detector">
+                            <span>Live Demo</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                            </svg>
+                        </a>
+                        <a href="https://github.com/rp710/NetworkSecurity" class="project-link magnetic" target="_blank" rel="noopener noreferrer" aria-label="View GitHub repo for Network Security Threat Detector">
+                            <span>GitHub</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 3: Diabetes Prediction -->
+            <article class="project-card reveal" data-delay="0.1">
+                <div class="project-visual" style="--grad-1: #ec4899; --grad-2: #f43f5e; --grad-3: #f97316;">
+                    <div class="project-visual-inner">
+                        <div class="pv-shape pv-shape-1"></div>
+                        <div class="pv-shape pv-shape-2"></div>
+                        <div class="pv-shape pv-shape-3"></div>
+                        <div class="pv-grid"></div>
+                        <div class="pv-icon">
+                            <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="project-number">03</div>
+                </div>
+                <div class="project-info">
+                    <div class="project-meta">
+                        <span class="project-category">Deep Learning • Healthcare Analytics</span>
+                    </div>
+                    <h3 class="project-title">Diabetes Prediction Engine</h3>
+                    <p class="project-description">
+                        A diagnostic analytics dashboard assessing diabetes risk probability from clinical health metrics. Features a custom Hybrid ANN-ANFIS architecture alongside a standard Feedforward Neural Network, with real-time risk predictions via an interactive Streamlit interface and dual-model comparison.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Keras</span>
+                        <span class="tech-tag">Streamlit</span>
+                        <span class="tech-tag">ANN-ANFIS</span>
+                        <span class="tech-tag">Scikit-Learn</span>
+                        <span class="tech-tag">Google Colab</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://diabetes-predictor-7.streamlit.app/" class="project-link magnetic" target="_blank" rel="noopener noreferrer" aria-label="View live demo of Diabetes Prediction Engine">
+                            <span>Live Demo</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                            </svg>
+                        </a>
+                        <a href="https://github.com/rp710/Diabetes-prediction-using-soft-computing-approaches" class="project-link magnetic" target="_blank" rel="noopener noreferrer" aria-label="View GitHub repo for Diabetes Prediction Engine">
+                            <span>GitHub</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 4: Loan Approval System -->
+            <article class="project-card reverse reveal" data-delay="0.1">
+                <div class="project-visual" style="--grad-1: #f59e0b; --grad-2: #eab308; --grad-3: #fbbf24;">
+                    <div class="project-visual-inner">
+                        <div class="pv-shape pv-shape-1"></div>
+                        <div class="pv-shape pv-shape-2"></div>
+                        <div class="pv-shape pv-shape-3"></div>
+                        <div class="pv-grid"></div>
+                        <div class="pv-icon">
+                            <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="6" width="20" height="12" rx="2"/>
+                                <circle cx="12" cy="12" r="2.5"/>
+                                <path d="M6 12h.01M18 12h.01"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="project-number">04</div>
+                </div>
+                <div class="project-info">
+                    <div class="project-meta">
+                        <span class="project-category">FinTech • Two-Stage ML System</span>
+                    </div>
+                    <h3 class="project-title">Two-Stage Loan Approval Prediction System</h3>
+                    <p class="project-description">
+                        A two-stage pipeline that mirrors real underwriting: a classifier first decides approve/reject, then — for approved applicants only — a conditional regression model predicts the optimal loan amount. Built on a Scikit-learn preprocessing pipeline (imputing, scaling, encoding) across 10 applicant features including income, CIBIL score, and asset values, with a Streamlit interface for real-time decisions.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Scikit-Learn</span>
+                        <span class="tech-tag">Random Forest</span>
+                        <span class="tech-tag">Streamlit</span>
+                        <span class="tech-tag">Joblib</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://rp7102-loan-approval.streamlit.app/" class="project-link magnetic" target="_blank" rel="noopener noreferrer" aria-label="View live demo of Two-Stage Loan Approval Prediction System">
+                            <span>Live Demo</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                            </svg>
+                        </a>
+                        <a href="https://github.com/rp710/loan-approval-system" class="project-link magnetic" target="_blank" rel="noopener noreferrer" aria-label="View GitHub repo for Two-Stage Loan Approval Prediction System">
+                            <span>GitHub</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- ===== SKILLS SECTION ===== -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section-label reveal">
+                <span class="label-line"></span>
+                <span>Tech Stack</span>
+            </div>
+            <h2 class="section-heading reveal">
+                Tools &amp; <span class="text-gradient">Technologies</span>
+            </h2>
+            <div class="skills-grid">
+                <div class="skill-category glass reveal" data-delay="0.05">
+                    <div class="skill-category-icon">
+                        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="3"/>
+                            <path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/>
+                        </svg>
+                    </div>
+                    <h3 class="skill-category-title">Machine Learning</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">Scikit-Learn</div>
+                        <div class="skill-item">XGBoost</div>
+                        <div class="skill-item">CatBoost</div>
+                        <div class="skill-item">PyTorch</div>
+                        <div class="skill-item">MLflow</div>
+                        <div class="skill-item">ANFIS</div>
+                    </div>
+                </div>
+                <div class="skill-category glass reveal" data-delay="0.1">
+                    <div class="skill-category-icon">
+                        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                        </svg>
+                    </div>
+                    <h3 class="skill-category-title">Data &amp; Analytics</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">Pandas</div>
+                        <div class="skill-item">NumPy</div>
+                        <div class="skill-item">Matplotlib</div>
+                        <div class="skill-item">Seaborn</div>
+                        <div class="skill-item">Plotly</div>
+                        <div class="skill-item">SciPy</div>
+                    </div>
+                </div>
+                <div class="skill-category glass reveal" data-delay="0.15">
+                    <div class="skill-category-icon">
+                        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                            <line x1="8" y1="21" x2="16" y2="21"/>
+                            <line x1="12" y1="17" x2="12" y2="21"/>
+                        </svg>
+                    </div>
+                    <h3 class="skill-category-title">Backend &amp; APIs</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">Python</div>
+                        <div class="skill-item">FastAPI</div>
+                        <div class="skill-item">Flask</div>
+                        <div class="skill-item">Streamlit</div>
+                        <div class="skill-item">MongoDB</div>
+                        <div class="skill-item">REST APIs</div>
+                    </div>
+                </div>
+                <div class="skill-category glass reveal" data-delay="0.2">
+                    <div class="skill-category-icon">
+                        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/>
+                            <line x1="4" y1="22" x2="4" y2="15"/>
+                        </svg>
+                    </div>
+                    <h3 class="skill-category-title">DevOps &amp; MLOps</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">Docker</div>
+                        <div class="skill-item">GitHub Actions</div>
+                        <div class="skill-item">Prometheus</div>
+                        <div class="skill-item">Grafana</div>
+                        <div class="skill-item">AWS</div>
+                        <div class="skill-item">DagsHub</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-bg-text" aria-hidden="true">HELLO</div>
+                <div class="contact-content">
+                    <div class="section-label reveal">
+                        <span class="label-line"></span>
+                        <span>Get in Touch</span>
+                    </div>
+                    <h2 class="contact-heading reveal">
+                        Let's build something<br><span class="text-gradient">extraordinary</span> together.
+                    </h2>
+                    <p class="contact-description reveal" data-delay="0.1">
+                        I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision. Whether it's an ML system, a data pipeline, or something entirely new — let's talk.
+                    </p>
+                    <a href="mailto:rohalpatel25@gmail.com" class="contact-email magnetic reveal" data-delay="0.15">
+                        <span>rohalpatel25@gmail.com</span>
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                        </svg>
+                    </a>
+                    <div class="contact-socials reveal" data-delay="0.2">
+                        <a href="https://github.com/rp710" class="social-link magnetic" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                            </svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/patelrohal/" class="social-link magnetic" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <span class="footer-text">&copy; 2026 Rohal Patel. Crafted with precision.</span>
+                <a href="#hero" class="footer-back-top magnetic" aria-label="Back to top">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 19V5M5 12l7-7 7 7"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
