@@ -1407,3 +1407,6 @@ img {
 [data-delay] {
     transition-delay: calc(var(--reveal-delay, 0) * 1s);
 }
+
+/* six skill cards */
+@media (min-width: 1025px) { .skills-grid { grid-template-columns: repeat(3, 1fr); } }
